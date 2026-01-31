@@ -1,0 +1,7 @@
+{
+  "name": "ShelfSense AI",
+  "description": "An intelligent retail inventory management system that uses AI-powered CCTV analytics to reduce waste, predict demand based on customer-product interactions, and optimize stock levels.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
